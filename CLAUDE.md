@@ -56,6 +56,7 @@ Landing page de venda do calendário 2027 ilustrado da artista @brubregas (Bru B
 - Para testar localmente, abra `index.html` no navegador. Depois do merge, clique nos dois botões, em PT e em EN, e confirme o checkout.
 
 ## Pendências conhecidas (fora do código)
+- **Teste em produção em curso (até 06/12/2026):** os dois Payment Links têm `allow_promotion_codes: true` e existem códigos de teste com `metadata.purpose = teste-producao` (cupões `StSeklqC` e `zXANmmWi`). Depois dos testes: desativar os códigos, apagar os cupões e voltar a pôr `allow_promotion_codes: false`.
 - A verificação de identidade da artista está "unverified" no Stripe. É preciso reenviar o documento.
 - Ativar no painel do Stripe as notificações de venda e os recibos para o comprador.
 - As faturas têm de ser emitidas em software certificado pela AT, porque o recibo do Stripe não serve como fatura.
